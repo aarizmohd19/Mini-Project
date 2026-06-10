@@ -11,6 +11,9 @@
         <div class="w-full flex items-end">
             <a href="/logout" class="px-3 py-2 rounded-md bg-red-400 text-sm mb-5 inline-block">Logout</a>
         </div>
+        <div class="w-20 h-20 bg-red-500 rounded-md">
+            <img class=" w-full h-full object-cover" src="/images/uploads/<%= user.profilepic %>" alt="">
+        </div>
         <h3 class="text-3xl mb-1 text-blue-400" > <span class="text-zinc-300 font-light"> Hey,</span><%= user.username%></h3>
         <h5 class="text-xl mb-5">You can create new post here</h5>
         <form method="post" action="/post">
